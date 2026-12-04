@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>הזהבית: עיירת הדגם של סבא</title>
+<meta name="description" content="משחק קווסט משפחתי על לוח אחד גדול: עיירת הדגם של סבא יוסף והקטר הזהוב.">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="viewport" aria-label="עיירת הדגם של סבא. גררו כדי לשוטט, גלגלו או צבטו כדי להתקרב.">
+  <div id="world"><svg id="board" viewBox="0 0 3000 2000" width="3000" height="2000" xmlns="http://www.w3.org/2000/svg"></svg></div>
+</main>
+
+<nav id="controls" aria-label="תצוגה">
+  <button id="zin" aria-label="התקרבות">＋</button>
+  <button id="zout" aria-label="התרחקות">－</button>
+  <button id="zfit" aria-label="כל הלוח">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6M21 9V3h-6M3 15v6h6M21 15v6h-6" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>
+  </button>
+  <button id="fs" aria-label="מסך מלא">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="6" width="16" height="12" rx="1.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M8 10h8v4H8z" fill="currentColor"/></svg>
+  </button>
+  <button id="teacherBtn" class="wide">למורה</button>
+</nav>
+
+<svg id="mini" viewBox="0 0 3000 2000" aria-label="מפה קטנה של הלוח" role="img"></svg>
+
+<div id="trayWrap"><div id="heldName" hidden aria-live="polite"></div><div id="tookName" aria-live="polite"></div><div id="tray" aria-label="החפצים שלקחתם"></div></div>
+<div id="hand" aria-hidden="true"></div>
+
+<dialog id="teacher" aria-label="מצב מורה">
+  <button id="tClose" class="x" aria-label="סגירה">✕</button>
+  <h2>מצב מורה</h2>
+  <div id="tLock">
+    <p>הכניסו את קוד המורה. הקוד נקבע בקובץ <code>js/data.js</code>.</p>
+    <form id="tForm"><input id="tcode" inputmode="numeric" autocomplete="off" aria-label="קוד מורה"><button type="submit">כניסה</button></form>
+    <p class="small">באתר סטטי הקוד רק מונע הצצה מקרית. הוא לא אבטחה.</p>
+  </div>
+  <div id="tBody" hidden>
+    <p class="small">רמזים ניתנים רק בעל פה, לפי שיקול דעתכם. כשהקבוצה שואלת "מה עושים?", כוונו לחידה הפתוחה הפשוטה ביותר.</p>
+    <div id="tList"></div>
+    <button id="tReset" class="danger" type="button">איפוס המשחק</button>
+  </div>
+</dialog>
+
+<script src="js/data.js"></script>
+<script src="js/art-core.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/art-lake.js"></script>
+<script src="js/art-track.js"></script>
+<script src="js/art-yard.js"></script>
+<script src="js/art-mountain.js"></script>
+<script src="js/art-north.js"></script>
+<script src="js/art-town.js"></script>
+<script src="js/art-station.js"></script>
+<script src="js/art-fair.js"></script>
+<script src="js/art-bench.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
